@@ -1,0 +1,14 @@
+{
+  "name": "cv-skill",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Your AI writes a CV from your real work, with the proof in bold, and checks the finished PDF.",
+  "plugins": [
+    {
+      "name": "job-search",
+      "source": "./",
+      "description": "Your AI writes a CV from your real work, with the proof in bold, and checks the finished PDF."
+    }
+  ]
+}

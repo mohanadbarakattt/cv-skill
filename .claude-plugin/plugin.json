@@ -1,0 +1,22 @@
+{
+  "name": "job-search",
+  "version": "1.0.0",
+  "description": "Your AI writes a CV from your real work, with the proof in bold, and checks the finished PDF.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/cv-skill",
+  "license": "MIT",
+  "keywords": [
+    "cv",
+    "resume",
+    "resume-builder",
+    "ats",
+    "job-search",
+    "career",
+    "claude-skills",
+    "claude-code",
+    "agent-skills"
+  ]
+}
